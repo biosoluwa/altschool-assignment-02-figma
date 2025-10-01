@@ -1,0 +1,237 @@
+body {
+  font-family: "Archivo", sans-serif;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: stretch;
+  height: auto;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  margin: 0 auto;
+  max-width: 1300px;
+}
+
+.dog {
+  height: auto;
+  width: 100%;
+}
+
+.small-images {
+  width: 117px;
+  height: 147px;
+}
+
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.bejamas {
+  width: 159px;
+  height: 25.22px;
+}
+.cart-icon {
+  width: 54px;
+  height: 54px;
+}
+
+.sam-button {
+  display: flex;
+  justify-content: space-between;
+}
+
+.add-to-cart {
+  background-color: black;
+  color: white;
+  width: 257px;
+  height: 47px;
+  cursor: pointer;
+  font-size: 23px;
+  font-weight: 500;
+  padding: 0;
+}
+hr {
+  background-color: #e4e4e4;
+  width: 100%;
+}
+
+.dog-photo {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+.day-photo {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  background-color: white;
+  color: black;
+  width: 250px;
+  height: 30px;
+  font-size: 20px;
+  font-weight: bold;
+  padding: 10px 15px;
+}
+
+.about-samuri-also-buy {
+  display: flex;
+  justify-content: space-between;
+  gap: 200px;
+}
+.buy-images {
+  display: flex;
+  gap: 20px;
+}
+.photography-sort {
+  display: flex;
+  justify-content: space-between;
+}
+.grey-text {
+  color: #9b9b9b;
+}
+
+.best-seller-image {
+  position: relative;
+  width: auto;
+  height: auto;
+}
+.best-seller {
+  position: absolute;
+  top: 0;
+  left: 0;
+  color: black;
+  background-color: white;
+  overflow: hidden;
+}
+.other-images {
+  position: relative;
+  width: auto;
+  height: auto;
+  overflow: hidden;
+}
+
+.add-cart {
+  position: absolute;
+  top: 350px;
+  left: 0;
+  width: 100%;
+  height: 40px;
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  line-height: 40px;
+}
+.buy-these-images {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.best-seller-image img,
+.other-images img {
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  display: block;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 40px;
+}
+
+.details-text {
+  text-align: right;
+}
+.also-buy p {
+  text-align: right;
+}
+
+.dark-grey-text {
+  color: #656565;
+}
+
+.filters {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 40px;
+}
+.filters > div {
+  margin: 0;
+  padding: 0;
+}
+.custom-checkbox input[type="checkbox"] {
+  accent-color: black;
+  color: white;
+  border: solid black 3px;
+}
+
+.footer {
+  text-align: center;
+}
+.page-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 29px;
+  font-weight: 600;
+  gap: 10px;
+}
+
+.blac-controls {
+  cursor: pointer;
+  user-select: none;
+}
+
+.grey-control {
+  color: #b4b4b4;
+}
+.modal-overlay,
+.mobile-filter-button {
+  display: none;
+}
+@media (max-width: 500px) {
+  .layout {
+    display: block;
+  }
+  .layout .filters {
+    display: none;
+  }
+  .about-samuri-also-buy {
+    flex-direction: column;
+  }
+  .buy-these-images {
+    grid-template-columns: 1fr;
+  }
+
+  .modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: rgba(0, 0, 0, 0.7);
+  }
+  .mobile-filter-button {
+    display: block;
+  }
+
+  .modal-content {
+    background-color: white;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+  }
+  .sort-by{
+    display: none;
+  }
+}

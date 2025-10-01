@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <nav class="nav-bar">
+        <img
+          src="/assets/images/Group 12.png"
+          alt="company logo"
+          class="bejamas"
+        />
+        <img
+          src="assets/images/Group 3.1.svg"
+          alt="cart icon"
+          class="cart-icon"
+        />
+      </nav>
+      <hr />
+      <main>
+        <section>
+          <div class="sam-button">
+            <h1>Samuri king Resting</h1>
+            <button class="add-to-cart">ADD TO CART</button>
+          </div>
+          <div class="dog-photo">
+            <img src="assets/images/Dog image.jpg" alt="A dog" class="dog" />
+            <span class="day-photo">Photo of the day</span>
+          </div>
+          <div class="about-samuri-also-buy">
+            <div class="about-samuri">
+              <p style="font-size: 22px; font-weight: 700">
+                About the samurai king Resting
+              </p>
+              <p
+                class="dark-grey-text"
+                style="font-size: 22px; font-weight: 700"
+              >
+                Pets
+              </p>
+              <p
+                style="font-size: 18px; font-weight: 400"
+                class="dark-grey-text"
+              >
+                So how did the classical Latin become so incoherent? According
+                to McClintock, a 15th century typesetter likely scrambled part
+                of Cicero's De Finibus in order to provide placeholder text to
+                mockup various fonts for a type specimen book.So how did the
+                classical Latin become so incoherent? According to McClintock, a
+                15th century typesetter likely scrambled part of Cicero's De
+                Finibus in order to provide placeholder text to mockup various
+                fonts for a type specimen book.So how did the classical Latin
+                become so incoherent? According to McClintock.
+              </p>
+            </div>
+            <div class="also-buy">
+              <p>People also buy</p>
+              <div class="buy-images">
+                <img
+                  src="assets/images/man at door, yellow building.jpg"
+                  alt=""
+                  class="small-images"
+                />
+                <img
+                  src="assets/images/window flower.jpg"
+                  alt=""
+                  class="small-images"
+                />
+                <img
+                  src="assets/images/egg ballon.jpg"
+                  alt=""
+                  class="small-images"
+                />
+              </div>
+              <div class="details-text">
+                <p>Details</p>
+                <p class="dark-grey-text">Size: 1020 x 1020 pixel</p>
+                <p class="dark-grey-text">Size: 15 mb</p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <hr />
+        <section>
+          <div class="photography-sort">
+            <p style="font-size: 30px; font-weight: 700">
+              Photography/ <span class="grey-text">Premium Photos </span>
+            </p>
+            <div class="sort-filter-controls">
+            <p class="sort-by"><span class="grey-text">⇅ Sort By </span>Price ∨</p>
+            <button onclick="openFilterModal()" class="mobile-filter-button"><img src="assets/images/filter icon.png" alt="filter"></button>
+            </div>
+          </div>
+          <div class="layout">
+            <div class="filters">
+              <p>Category</p>
+              <div class="custom-checkbox">
+                <input type="checkbox" name="" id="people" />
+                <label for="people">People</label>
+              </div>
+              <div class="custom-checkbox">
+                <input type="checkbox" name="" id="premium" />
+                <label for="premium">Premium</label>
+              </div>
+              <div class="custom-checkbox">
+                <input type="checkbox" checked name="" id="pets" />
+                <label for="pets">Pets</label>
+              </div>
+              <div class="custom-checkbox">
+                <input type="checkbox" checked name="" id="food" />
+                <label for="food">Food</label>
+              </div>
+              <div class="custom-checkbox">
+                <input type="checkbox" checked name="" id="landmarks" />
+                <label for="landmarks">Landmarks</label>
+              </div>
+              <div class="custom-checkbox">
+                <input type="checkbox" name="" id="cities" />
+                <label for="cities">Cities</label>
+              </div>
+              <div class="custom-checkbox">
+                <input type="checkbox" name="" id="nature" />
+                <label for="nature">Nature</label>
+              </div>
+              <hr />
+
+              <p>Price range</p>
+
+              <div class="custom-checkbox">
+                <input type="checkbox" name="" id="lower" />
+                <label for="lower">Lower than $20</label>
+              </div>
+              <div class="custom-checkbox">
+                <input type="checkbox" name="" id="100" />
+                <label for="100">$20 - $100</label>
+              </div>
+              <div class="custom-checkbox">
+                <input type="checkbox" name="" id="200" />
+                <label for="200">$100 - $200</label>
+              </div>
+              <div class="custom-checkbox">
+                <input type="checkbox" name="" id="more" />
+                <label for="more">More than $200</label>
+              </div>
+            </div>
+            <div class="buy-these-images">
+              <div class="best-seller-image">
+                <img src="assets/images/two women.jpg" alt="" />
+                <span class="best-seller">Best Seller</span>
+                <button class="add-cart">ADD TO CART</button>
+                <p class="dark-grey-text">People</p>
+                <p><strong>Red Bench</strong></p>
+                <p class="dark-grey-text">$3.89</p>
+              </div>
+
+              <div class="other-images">
+                <img src="assets/images/egg ballon.jpg" alt="Egg Ballon" />
+                <button class="add-cart">ADD TO CART</button>
+                <p class="dark-grey-text">Food</p>
+                <p><strong>Egg Ballon</strong></p>
+                <p class="dark-grey-text">$93.89</p>
+              </div>
+
+              <div class="other-images">
+                <img src="assets/images/egg ballon.jpg" alt="Egg Ballon" />
+                <button class="add-cart">ADD TO CART</button>
+                <p class="dark-grey-text">Food</p>
+                <p><strong>Egg Ballon</strong></p>
+                <p class="dark-grey-text">$93.89</p>
+              </div>
+
+              <div class="other-images">
+                <img src="assets/images/man at ocean.png" alt="Man" />
+                <button class="add-cart">ADD TO CART</button>
+                <p class="dark-grey-text">People</p>
+                <p><strong>Man</strong></p>
+                <p class="dark-grey-text">$100.00</p>
+              </div>
+
+              <div class="other-images">
+                <img
+                  src="assets/images/red building, blue sy.jpg"
+                  alt="Architecture"
+                />
+                <button class="add-cart">ADD TO CART</button>
+                <p class="dark-grey-text">Landmarks</p>
+                <p><strong>Architecture</strong></p>
+                <p class="dark-grey-text">$101.00</p>
+              </div>
+
+              <div class="other-images">
+                <img
+                  src="assets/images/red building, blue sy.jpg"
+                  alt="Architecture"
+                />
+                <button class="add-cart">ADD TO CART</button>
+                <p class="dark-grey-text">Landmarks</p>
+                <p><strong>Architecture</strong></p>
+                <p class="dark-grey-text">$101.00</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer>
+        <div class="page-controls">
+          <span class="blac-control">&lt;</span>
+          <span class="grey-control">1</span>
+          <span class="grey-control">2</span>
+          <span class="blac-control">3</span>
+          <span class="grey-control">4</span>
+          <span class="blac-control">&gt;</span>
+        </div>
+      </footer>
+    </div>
+    <script src="index.js"></script>
+    </div>
+    <script src="index.js"></script>
+
+    <div id="filterModal" class="modal-overlay">
+        <div class="modal-content">
+            
+            <div class="modal-header">
+                <span class="filter-title">Filter</span>
+                <button class="close-button" onclick="closeFilterModal()">&times;</button>
+            </div>
+
+            <div class="modal-body">
+                <div class="filters-content">
+                    <p>Category</p>
+                    <div class="custom-checkbox">
+                        <input type="checkbox" name="" id="people" />
+                        <label for="people">People</label>
+                    </div>
+                    <div class="custom-checkbox">
+                        <input type="checkbox" name="" id="premium" />
+                        <label for="premium">Premium</label>
+                    </div>
+                    <div class="custom-checkbox">
+                        <input type="checkbox" checked name="" id="pets" />
+                        <label for="pets">Pets</label>
+                    </div>
+                    <div class="custom-checkbox">
+                        <input type="checkbox" checked name="" id="food" />
+                        <label for="food">Food</label>
+                    </div>
+                    <div class="custom-checkbox">
+                        <input type="checkbox" checked name="" id="landmarks" />
+                        <label for="landmarks">Landmarks</label>
+                    </div>
+                    <div class="custom-checkbox">
+                        <input type="checkbox" name="" id="cities" />
+                        <label for="cities">Cities</label>
+                    </div>
+                    <div class="custom-checkbox">
+                        <input type="checkbox" name="" id="nature" />
+                        <label for="nature">Nature</label>
+                    </div>
+                    <hr />
+
+                    <p>Price range</p>
+
+                    <div class="custom-checkbox">
+                        <input type="checkbox" name="" id="lower" />
+                        <label for="lower">Lower than $20</label>
+                    </div>
+                    <div class="custom-checkbox">
+                        <input type="checkbox" name="" id="100" />
+                        <label for="100">$20 - $100</label>
+                    </div>
+                    <div class="custom-checkbox">
+                        <input type="checkbox" name="" id="200" />
+                        <label for="200">$100 - $200</label>
+                    </div>
+                    <div class="custom-checkbox">
+                        <input type="checkbox" name="" id="more" />
+                        <label for="more">More than $200</label>
+                    </div>
+                </div>
+                </div>
+
+            <div class="modal-footer">
+                <button class="clear-button" onclick="clearFilters()">CLEAR</button>
+                <button class="save-button" onclick="applyFilters()">SAVE</button>
+            </div>
+        </div>
+    </div>
+    
+  </body>
+</html>
+  </body>
+</html>
